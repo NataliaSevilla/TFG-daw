@@ -1,0 +1,148 @@
+
+
+.proximaLectura {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 70% 25%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    max-width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*----------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+ ------------------------------------------Estilo de la izquierda---------------------------------
+ -----------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------*/
+.proximaLecturaIzquierda {
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3);
+}
+
+/* ubicacion de las 3 cajas (texto, formulario y link para ir al stock*/
+
+.proximaLecturaIzquierda .textoProximaLectura {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+
+.proximaLecturaIzquierda .formulario-lectura {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+
+.proximaLecturaIzquierda .linkAtras-lectura {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    margin-left: 50%;
+}
+
+/* Espacio entre párrafos*/
+
+.proximaLecturaIzquierda .textoProximaLectura p {
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+/*estilo al texto de nueva lectura o reeler*/
+
+.proximaLecturaIzquierda .textoProximaLectura p span {
+    font-weight: bold;
+}
+
+.proximaLecturaIzquierda .textoProximaLectura .texto-centrado {
+    text-align: center;
+}
+
+/* Estilo para el formulario*/
+
+.proximaLecturaIzquierda form {
+    background-color: #732929;
+    color:  #f2c48d;
+    border-radius: 1em;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(2);
+
+}
+
+.proximaLecturaIzquierda form label{
+
+    color: #f2dcc9;
+    margin-bottom: 2em;
+    justify-self: start;
+}
+
+.proximaLecturaIzquierda form select{
+    background-color: #f2dcc9;
+    color: #732929;
+    width: 20vw;
+    border-radius: 0.5em;
+    padding-left: 1em;
+    justify-self: end;
+    
+}
+
+.proximaLecturaIzquierda form input[type="submit"] {
+    width: 200%;
+    height: 50%;
+    background-color: #f2dcc9;
+    color: #732929;
+    padding-right: 1em;
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+    border-right: 3px solid whitesmoke;
+    border-top: 3px solid whitesmoke;
+    margin-top: 2em;
+    justify-self: start;
+}
+
+.proximaLecturaIzquierda form input[type="submit"]:hover {
+    transform: scale(1.05);
+}
+
+
+/* Estilo del link del boton para ir al stock de libros*/
+
+.proximaLecturaIzquierda .linkAtras-lectura a img {
+    width: 20%;
+}
+.proximaLecturaIzquierda .linkAtras-lectura:hover {
+    transform: scale(1.05);
+}
+
+/*----------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+ ------------------------------------------Estilo de la derecha---------------------------------
+ -----------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------*/
+
+.proximaLecturaDerecha {
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+}
+
+.proximaLecturaDerecha p {
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+
+
+/*----------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+ ------------------------------------------Responsive---------------------------------
+ -----------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------*/
+
+
+ @media (max-width: 576px) {
+  
+  }

@@ -1,0 +1,221 @@
+.mainPrincipal {
+  display: grid;
+  grid-template-columns: 20% 50% 20%;
+  grid-column-gap: 5%;
+  margin: 20px auto;
+  max-width: 80%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/*Estilo del lateral izquierdo */
+.lateral-izq {
+  background-color: #f2c48d;
+  color: #0d0d0d;
+  border-radius: 2em;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.5fr 1.5fr;
+  padding: 1em;
+}
+
+/*Estilo de la imagen para que sobresalga un poco de su contenedor.*/
+
+.imagen-lateral-I {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagen-lateral-I img {
+  max-width: 100%;
+  height: auto;
+  transform: scale(1.8);
+  transform-origin: bottom bottom;
+}
+
+/*Estilo del contenedor central, donde son 2 columnas.*/
+.central {
+  background-color: #f2c48d;
+  color: #0d0d0d;
+  border-radius: 2em;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  grid-template-rows: 1fr;
+  justify-content: space-between;
+  padding: 1em;
+}
+
+/*Estilos de los texto del título, de los párrafos y del li (listado).*/
+
+.titulo-libros {
+  text-align: center;
+  font-size: 4rem;
+  color: #0d0d0d;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.main-texto p {
+  text-align: left;
+  font-size: small;
+}
+
+.main-texto ul li {
+  text-align: left;
+  font-size: small;
+}
+
+/* Estilo de la imagen. */
+.main-imagen img {
+  margin: auto;
+  max-width: 100%;
+  height: auto;
+  transform: scale(1.5);
+  transform-origin: top center;
+}
+
+/*Estilo del contenedor lateral derecho donde se aloja un texto y una imagen.*/
+
+.lateral-derch {
+  background-color: #f2c48d;
+  color: #0d0d0d;
+  border-radius: 2em;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr;
+  padding: 1em;
+}
+
+/*Estilo del texto en el lateral derecho, donde se indica el espacio que debe
+de ocupar y el estilo de letra que debe de tener.*/
+
+.texto-lateral-D {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  text-align: center;
+  font-size: larger;
+  font-weight: bolder;
+}
+
+/*Se indica el espacio a ocupar y su contenido se le aplicará flex y estara centrado
+tanto en vertical como en horizontal*/
+
+.imagen-lateral-D {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*Estilo a la imagen donde ocupara el doble de su tamaño permitido
+en su contenedor y estará centrado, lo que provoca que la imagen sobresalga un poco 
+de su contenedor.*/
+
+.imagen-lateral-D img {
+  max-width: 100%;
+  height: auto;
+  transform: scale(1.8);
+  transform-origin: center center;
+}
+
+/*
+  *********************************
+  ********* RESPONSIVE ************
+  ********* EL MAIN PRINCIPAL *****
+  *********************************
+  */
+
+@media (max-width: 992px) {
+  .mainPrincipal {
+    display: grid;
+    grid-template-columns: 30% 75%;
+    grid-column-gap: 5%;
+    margin: 0 auto;
+    max-width: 80%;
+
+  }
+
+  .lateral-derch {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
+
+  .lateral-izq {
+    display: none;
+  }
+
+  .central {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+  .main-texto p {
+    font-size: x-large;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 576px) {
+  /* La nueva ubicación de las cajas del main.*/
+  .mainPrincipal {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 1.5fr 0.5fr;
+    grid-row-gap: 2%;
+  }
+
+  .main-texto p {
+    font-size: large;
+    text-align: justify;
+  }
+
+  /*Se oculta la caja, ya que no muestra ninguna información, solo una imagen.*/
+
+  .lateral-izq {
+    display: none;
+  }
+
+  .central {
+    grid-column: 1 / 2;
+    grid-row: 1/ 2;
+    margin-bottom: 1em;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 1fr 0.5fr;
+  }
+
+  .main-texto p {
+    grid-column: 1 / 2;
+    grid-row: 1/ 2;
+    font-size: large;
+    text-align: justify;
+  }
+
+  .main-imagen {
+    grid-column: 1 / 2;
+    grid-row: 2/ 3;
+    justify-self: center;
+    align-self: center;
+  }
+
+  .main-imagen img {
+    max-width: 70%;
+    height: auto;
+    transform: scale(1.3);
+    transform-origin: bottom left;
+  }
+  .lateral-derch {
+    grid-column: 1 / 2;
+    grid-row: 2/ 3;
+    margin-bottom: 1em;
+  }
+
+  .lateral-derch div img {
+    max-width: 50%;
+    height: auto;
+  }
+}

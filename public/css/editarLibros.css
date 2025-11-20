@@ -1,0 +1,529 @@
+
+  
+  .ontainer-editarLibro {
+    display: grid;
+    grid-template-columns: 70% 25%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* La caja de la izquierda sera 1 columna y 2 filas, la primera 
+es mas chica ya que solo contiene un título.*/
+  .editarLibro-izquierda {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.2fr 1fr;
+  }
+  /* el formulario se le aplica grid para ordenar todos sus item
+tendra 2 columnas y 4 filas y más estilos.*/
+  .editarLibro-izquierda form {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-template-rows: repeat(9, 1fr);
+    background-color: #732929;
+    color: #f2dcc9;
+    border-radius: 2em;
+    padding: 2em;
+  }
+
+  /*ubicacion de los elementos dentro del contenedor
+editarLibro-izquierda
+*/
+
+  .editarLibro-izquierda h2 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    justify-self: center;
+  }
+
+  .editarLibro-izquierda form {
+    margin-top: 2em;
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  /*Estilo de los input*/
+
+  .editarLibro-izquierda form div select {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 0.5em;
+    padding-left: 1em;
+  }
+
+  .editarLibro-izquierda form div textarea {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 0.5em;
+    padding-left: 1em;
+  }
+
+  .editarLibro-izquierda form div input {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 0.5em;
+    padding-left: 1em;
+  }
+
+  /* Tamaño y tamaño*/
+
+  .editarLibro-izquierda form div input[type="submit"] {
+    width: 200%;
+    height: 50%;
+    padding-right: 1em;
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+    border-right: 3px solid whitesmoke;
+    border-top: 3px solid whitesmoke;
+  }
+
+  .editarLibro-izquierda form div input[type="text"] {
+    width: 240%;
+    height: 50%;
+  }
+
+  .editarLibro-izquierda form div input[type="file"] {
+    width: 127%;
+    height: 50%;
+  }
+
+  .editarLibro-izquierda form div textarea {
+    width: 220%;
+    height: 100%;
+  }
+
+  .editarLibro-izquierda form div select {
+    width: 365% !important;
+    height: 50% !important;
+  }
+  .editarLibro-izquierda form div input[type="number"] {
+    width: 80%;
+    height: 50%;
+    padding-right: 1em;
+  }
+  /*Ubicación de todos los elemento del formulario*/
+
+  .labelNombreLibroeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputNombreLibroeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelISBNeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputISBNeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelEditorialeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputEditorialeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 3 / 4;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .labelAutoreditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 4 / 5;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputAutoreditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 4 / 5;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelGeneroeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 5 / 6;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputGeneroeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 5 / 6;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelComentarioeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 6 / 7;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputComentarioeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 6 / 7;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelPortadaeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 7 / 8;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputPortadaeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 7 / 8;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelPagTotaleditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputPagTotaleditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 8 / 9;
+    justify-self: center;
+    margin: 1em;
+  }
+  .labelPagLeidaseditarLibro {
+    grid-column: 3 / 4;
+    grid-row: 8 / 9;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputPagLeidaseditarLibro {
+    grid-column: 4 / 5;
+    grid-row: 8 / 9;
+    justify-self: center;
+    margin: 1em;
+  }
+
+  .inputSubmiteditarLibro {
+    grid-column: 2 / 4;
+    grid-row: 9 / 10;
+    justify-self: center;
+    margin: 1em;
+  }
+
+  .inputSubmiteditarLibro:hover {
+    transform: scale(1.05);
+  }
+
+  /* Estilos para la caja de la derecha.*/
+  .editarLibro-derecha {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1.5fr 0.5fr;
+  }
+
+  /*Ubicacion de las cajas.*/
+
+  .imagen-editarLibro {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    justify-self: center;
+    align-self: center;
+    margin: 1em;
+  }
+
+  .texto-editarLibro {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+    align-self: center;
+    margin: 1em;
+    font-size: x-large;
+  }
+
+  .imagen-editarLibro img {
+    width: 100%;
+    height: auto;
+    transform: scale(2.5);
+    transform-origin: top top;
+  }
+
+  /* Estilo del lapiz
+  fuente: https://uiverse.io/Shoh2008/hot-hound-11 */
+
+  .loader {
+    position: relative;
+    height: 200px;
+    width: 200px;
+    border-bottom: 3px solid #732929;
+    box-sizing: border-box;
+    animation: drawLine 4s linear infinite;
+  }
+  
+  .loader:before {
+    content: "";
+    position: absolute;
+    left: calc(100% + 14px);
+    bottom: -6px;
+    width: 16px;
+    height: 100px;
+    border-radius: 20px 20px 50px 50px;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(#732929 6px, transparent 0),
+      linear-gradient(45deg, rgba(0, 0, 0, 0.02) 49%, white 51%),
+      linear-gradient(315deg, rgba(0, 0, 0, 0.02) 49%, white 51%),
+      linear-gradient( to bottom, #ffffff 10%, #732929 10%, #732929 90%, #ffffff 90% );
+    background-size: 3px 3px, 8px 8px, 8px 8px, 16px 88px;
+    background-position: center bottom, left 88px, right 88px, left top;
+    transform: rotate(25deg);
+    animation: pencilRot 4s linear infinite;
+  }
+  
+  @keyframes drawLine {
+    0%, 100% {
+      width: 0px
+    }
+  
+    45%, 55% {
+      width: 200px
+    }
+  }
+  
+  @keyframes pencilRot {
+    0%, 45% {
+      bottom: -6px;
+      left: calc(100% + 14px);
+      transform: rotate(25deg);
+    }
+  
+    55%,
+    100% {
+      bottom: -12px;
+      left: calc(100% + 16px);
+      transform: rotate(220deg);
+    }
+  }
+
+/*
+
+******************************************************************
+******************************************************************
+***************** responsive *************************************
+******************************************************************
+******************************************************************
+*/
+
+@media (max-width: 576px) {
+  .ontainer-editarLibro {
+    display: grid;
+    grid-template-columns: 100%;
+    justify-self: center;
+  }
+
+  .editarLibro-izquierda {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.1fr 1fr;
+  }
+
+  .editarLibro-izquierda form {
+    display: grid;
+    grid-template-columns: 0.4fr 1.6fr;
+    grid-template-rows: repeat(10, 1fr);
+  }
+
+  .editarLibro-izquierda form div input[type="submit"] {
+    width: 750%;
+    height: 80%;
+  }
+
+  .editarLibro-izquierda form div input[type="text"] {
+    width: 130%;
+    height: 50%;
+  }
+
+  .editarLibro-izquierda form div select {
+    width: 190% !important;
+    height: 80% !important;
+  }
+
+  .editarLibro-izquierda form div input[type="file"] {
+    width: 110%;
+    height: 50%;
+  }
+
+  .editarLibro-izquierda form div textarea {
+    width: 140%;
+    height: 80%;
+  }
+
+  .editarLibro-izquierda form div input[type="number"] {
+    width: 130%;
+    height: 50%;
+  }
+  /*Ubicación de todos los elemento del formulario*/
+
+  .labelNombreLibroeditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputNombreLibroeditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelISBNeditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputISBNeditarLibro {
+    grid-column: 2 / 53;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelEditorialeditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputEditorialeditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .labelAutoreditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputAutoreditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelGeneroeditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 5 / 6;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputGeneroeditarLibro {
+    grid-column: 2 / 5;
+    grid-row: 5 / 6;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelComentarioeditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 6 / 7;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputComentarioeditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 6 / 7;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelPortadaeditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 7 / 8;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputPortadaeditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 7 / 8;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelPagTotaleditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputPagTotaleditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 8 / 9;
+    justify-self: start;
+    margin: 1em;
+  }
+  .labelPagLeidaseditarLibro {
+    grid-column: 1 / 2;
+    grid-row: 9 / 10;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputPagLeidaseditarLibro {
+    grid-column: 2 / 3;
+    grid-row: 9 / 10;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputSubmiteditarLibro {
+    grid-column: 1 / 3;
+    grid-row: 10 / 11;
+    justify-self: start;
+    margin: 1em;
+  }
+
+  .inputSubmiteditarLibro:hover {
+    transform: scale(1.05);
+  }
+
+  .editarLibro-derecha {
+    display: none;
+  }
+}

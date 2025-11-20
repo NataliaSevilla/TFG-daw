@@ -1,0 +1,403 @@
+.ontainer-verinfo {
+    display: grid;
+    grid-template-columns: 70% 25%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* La caja de la izquierda sera 1 columna y 2 filas, la primera 
+es mas chica ya que solo contiene un título.*/
+.verinfo-izquierda {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.2fr 1fr;
+}
+/* el formulario se le aplica grid para ordenar todos sus item
+tendra 2 columnas y 4 filas y más estilos.*/
+.verinfo-izquierda form {
+    display: grid;
+    /* grid-template-columns: repeat(6, 1fr);*/
+    grid-template-columns: 8.33% 25% 8.33% 25% 8.33% 25%;
+    grid-template-rows: 15% 15% 15% 55%;
+    background-color: #732929;
+    color: #f2dcc9;
+    border-radius: 2em;
+    padding: 2em;
+}
+
+/*ubicacion de los elementos dentro del contenedor
+verinfo-izquierda
+*/
+
+.verinfo-izquierda h2 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    justify-self: center;
+}
+
+.verinfo-izquierda form {
+    margin-top: 2em;
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+    font-size: small;
+}
+
+/*Color de letra mas oscura de los input*/
+
+input::placeholder {
+    color: #3c3c40;
+}
+/*Estilo de los input*/
+
+.verinfo-izquierda form input {
+    background-color: #f2dcc9;
+    color: #732929;
+    font-weight: bold;
+    border-radius: 0.5em;
+    padding-left: 0.5em;
+}
+
+.verinfo-izquierda form textarea {
+    background-color: #f2dcc9;
+    color: #732929;
+    font-weight: bold;
+    border-radius: 0.5em;
+}
+
+.verinfo-izquierda form input[type="text"] {
+    width: 90%;
+    height: 50%;
+}
+
+.verinfo-izquierda form textarea {
+    width: 150%;
+    height: 100%;
+}
+
+/*Ubicación de todos los elemento del formulario*/
+
+.labelEditorialVI {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+}
+
+.inputEditorialVI {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+}
+
+.labelGeneroVI {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+}
+
+.inputGeneroVI {
+    grid-column: 4 / 5;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+}
+
+.labelISBNvi {
+    grid-column: 5 / 6;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+}
+
+.inputISBNvi {
+    grid-column: 6 / 7;
+    grid-row: 1 / 2;
+    justify-self: start;
+    margin: 1em;
+}
+.labelPtotalVI {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+}
+
+.inputPtotalVI {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+}
+
+.labelPLeidasVI {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+}
+.inputPLeidasVI {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+    justify-self: start;
+    margin: 1em;
+}
+
+.labelComentarioVI {
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+    justify-self: start;
+    align-self: center;
+    margin: 1em;
+}
+.texteareaComentarioVI {
+    grid-column: 1 / 6;
+    grid-row: 4/ 5;
+    justify-self: start;
+    margin: 1em;
+}
+.linkAtras {
+    background-color: #f2dcc9;
+    border-radius: 1em;
+    grid-column: 6 / 7;
+    grid-row: 4 / 5;
+    justify-self: start;
+    align-self: center;
+    margin: 1em;
+}
+
+.linkAtras a img {
+    margin: auto;
+    width: 50%;
+    height: auto;
+}
+.linkAtras:hover {
+    transform: scale(1.05);
+}
+
+/* Estilos para la caja de la derecha.*/
+
+.verinfo-derecha {
+    background-color: #f2dcc9;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1.7fr 0.3fr;
+}
+
+/*Ubicacion de las cajas.*/
+
+.imagen-verinfo {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    justify-self: center;
+    align-self: center;
+    margin: 1em;
+    overflow: hidden;
+}
+
+.texto-verinfo {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+    align-self: center;
+    margin: 1em;
+    font-size: x-large;
+}
+
+.texto-verinfo p span {
+    font-weight: bolder;
+}
+
+.imagen-verinfo {
+    max-width: 100%;
+    height: auto; /* Altura automática para mantener la proporción de aspecto */
+    display: block;
+}
+
+.imagen-verinfo img {
+    width: 100%;
+    height: auto;
+}
+
+/*
+
+******************************************************************
+******************************************************************
+***************** responsive *************************************
+******************************************************************
+******************************************************************
+*/
+
+@media (max-width: 576px) {
+    .ontainer-verinfo {
+        display: grid;
+        grid-template-columns: 100%;
+        gap: 2%;
+        justify-self: center;
+    }
+
+    .verinfo-izquierda {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.15fr 1fr;
+    }
+
+    .verinfo-izquierda form {
+        display: grid;
+        grid-template-columns: 0.4fr 1.6fr;
+        grid-template-rows: repeat(13, 0.2fr);
+    }
+
+    .verinfo-izquierda form input[type="submit"] {
+        width: 200%;
+        height: auto;
+    }
+
+    .verinfo-izquierda form input[type="text"] {
+        width: 150%;
+        height: auto;
+    }
+
+    .verinfo-izquierda form textarea {
+        background-color: #f2dcc9;
+        color: #732929;
+        border-radius: 2em;
+        width: 130%;
+        height: auto;
+    }
+
+    /*Ubicación de todos los elemento del formulario*/
+
+    .labelEditorialVI {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .inputEditorialVI {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .labelGeneroVI {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .inputGeneroVI {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .labelISBNvi {
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .inputISBNvi {
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+        justify-self: start;
+        margin: 1em;
+    }
+    .labelPtotalVI {
+        grid-column: 1 / 2;
+        grid-row: 4 / 5;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .inputPtotalVI {
+        grid-column: 2 / 3;
+        grid-row: 4 / 5;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .labelPLeidasVI {
+        grid-column: 1 / 2;
+        grid-row: 5 / 6;
+        justify-self: start;
+        margin: 1em;
+    }
+    .inputPLeidasVI {
+        grid-column: 2 / 3;
+        grid-row: 5 / 6;
+        justify-self: start;
+        margin: 1em;
+    }
+
+    .labelComentarioVI {
+        grid-column: 1 / 3;
+        grid-row: 6 / 7;
+        justify-self: center;
+        align-self: center;
+        margin: 1em;
+    }
+    .texteareaComentarioVI {
+        grid-column: 1 / 3;
+        grid-row: 7 / 11;
+        justify-self: start;
+        margin: 1em;
+    }
+    .linkAtras {
+        background-color: #f2dcc9;
+        width: 30%;
+        border-radius: 1em;
+        grid-column: 1 / 3;
+        grid-row: 12 / 13;
+        justify-self: center;
+        align-self: center;
+        margin: 1em;
+    }
+
+    .linkAtras a img {
+        width: 70%;
+        height: auto;
+        justify-self: center;
+    }
+    .linkAtras:hover {
+        transform: scale(1.05);
+    }
+
+    /* Estilos para la caja de la derecha.*/
+    .verinfo-derecha {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.3fr 1.7fr;
+    }
+
+    /*Orden del lado derecho texto e imagen*/
+
+    .texto-verinfo {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+    }
+
+    .imagen-verinfo {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+        margin-bottom: 1em;
+    }
+}

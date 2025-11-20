@@ -1,0 +1,589 @@
+* {
+    box-sizing: border-box;
+}
+
+/* 
+  
+  *****************************************************
+  *************** ESTILOS HEADER **********************
+  *****************************************************
+  
+  
+  Contenedor del header*/
+.container_header {
+    display: grid;
+    grid-template-columns: 60% 35%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    width: 80%;
+}
+
+/* Contenedor para el menú que está en la parte izquierda*/
+.izquierda_header {
+    background-color: #3c3c40;
+    border-radius: 2em;
+    display: grid;
+    grid-template-columns: repeat(5, 20%);
+    grid-template-rows: 1fr 0.5fr;
+    padding: 1em;
+}
+
+/* Contenedores para el logo con sus propias propiedades*/
+
+.logo_header {
+    /*La posición que tendrá dentro del grid en el menú de la izquierda_header.*/
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    /*Para centrar la img y el link.*/
+    text-align: center;
+    place-items: center;
+}
+
+.logo_header img {
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/*Contenedores para los 3 link con sus propias características*/
+
+.link-inicio {
+    grid-column: 3 / 4;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+    margin-top: 1em;
+}
+
+.link-inicio img {
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.link-inicio a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.link-inicio a:hover {
+    font-weight: bolder;
+}
+.link-links {
+    color: wheat;
+    grid-column: 4 / 5;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+    margin-top: 1em;
+}
+
+.link-links img {
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.link-links a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.link-links a:hover {
+    font-weight: bolder;
+}
+.link-MostrarStock {
+    color: whitesmoke;
+    grid-column: 5 / 6;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+    margin-top: 1em;
+}
+
+.link-MostrarStock img {
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.link-MostrarStock a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.link-MostrarStock a:hover {
+    font-weight: bolder;
+}
+
+/* Contenedor para el menú de la parte derecha*/
+
+/* contenedor cuando no está conectado el usuario*/
+
+.derecha_header_NC {
+    background-color: #3c3c40;
+    border-radius: 2em;
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    grid-template-rows: 1fr 0.5fr;
+    padding: 1em;
+}
+
+/* Contenedor cuando si esta conectado el usuario*/
+
+.derecha_header_SC {
+    background-color: #3c3c40;
+    border-radius: 2em;
+    display: grid;
+    grid-template-columns: repeat(3, 33%);
+    grid-template-rows: 1fr 0.5fr;
+    padding: 1em;
+}
+
+/* Iconos cuando no esta conectado el usuario sus estilos 
+  iniciar sesion y registrarse */
+.iniciar-sesion {
+    color: white;
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+}
+
+.iniciar-sesion img {
+    margin: 0 auto;
+    max-width: 80%;
+    height: auto;
+}
+
+.iniciar-sesion a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.iniciar-sesion a:hover {
+    font-weight: bolder;
+}
+
+.registrarse {
+    color: black;
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+}
+
+.registrarse img {
+    margin: 0 auto;
+    max-width: 80%;
+    height: auto;
+}
+
+.registrarse a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.registrarse a:hover {
+    font-weight: bolder;
+}
+
+/*Iconos cuando estas conectado
+  usuario, cerrar sesión y mostrar el stock del usuario*/
+
+.usuario {
+    color: white;
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+    margin-top: 1em;
+}
+
+.usuario img {
+    margin: 0 auto;
+    width: 90%;
+    height: auto;
+}
+
+/* El párrafo se pasa a bloque en línea para pueda coger las mismas características que los links.*/
+.usuario p {
+    display: inline;
+    color: #d9d9d9;
+    font-size: larger;
+    font-weight: bolder;
+}
+.usuario a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.usuario a:hover {
+    font-weight: bolder;
+}
+.cerrar-sesion {
+    color: black;
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+    margin-top: 1em;
+}
+
+.cerrar-sesion img {
+    margin: 0 auto;
+    width: 90%;
+    height: auto;
+}
+
+.cerrar-sesion a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.cerrar-sesion a:hover {
+    font-weight: bolder;
+}
+
+.stock-usuario {
+    color: black;
+    grid-column: 3 / 4;
+    grid-row: 1 / 3;
+    text-align: center;
+    place-items: center;
+    margin-top: 1em;
+}
+
+.stock-usuario img {
+    margin: 0 auto;
+    width: 90%;
+    height: auto;
+}
+
+.stock-usuario a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: larger;
+}
+
+.stock-usuario a:hover {
+    font-weight: bolder;
+}
+
+/*
+  *********************************
+  ********* RESPONSIVE ************
+  ********* EL HEADER *************
+  *********************************
+  */
+
+@media (max-width: 576px) {
+    body {
+        width: 100%;
+    }
+
+    /* Cuando la pantalla es mas chica todo estará en una columna*/
+    .container_header {
+        grid-template-columns: 1fr;
+    }
+
+    /* Cuando la pantalla es mas chica el menú se mostrará por filas*/
+    .izquierda_header {
+        grid-template-columns: 1fr;
+        grid-template: 1fr 1fr 1fr 1fr;
+        margin-bottom: 1em;
+        margin-top: 1em;
+    }
+
+    /*La ubicación de cada elemento del menú de la izquierda*/
+    .logo_header {
+        grid-column: 1 / 2;
+        grid-row: 1/ 2;
+    }
+
+    .link-inicio {
+        grid-column: 1 / 2;
+        grid-row: 2/ 3;
+    }
+    .link-links {
+        grid-column: 1 / 2;
+        grid-row: 3/ 4;
+    }
+    .link-MostrarStock {
+        grid-column: 1 / 2;
+        grid-row: 4/ 5;
+    }
+
+    /*La ubicación de cada elemento del menú de la izquierda
+      si el usuario no esta conectado*/
+
+    .derecha_header_NC {
+        grid-template-columns: 1fr;
+        grid-template: 1fr 1fr;
+    }
+
+    .iniciar-sesion {
+        grid-column: 1 / 2;
+        grid-row: 1/ 2;
+    }
+
+    .registrarse {
+        grid-column: 1 / 2;
+        grid-row: 2/ 3;
+    }
+
+    /*La ubicación de cada elemento del menú de la izquierda
+      si el usuario esta conectado*/
+
+    .derecha_header_SC {
+        grid-template-columns: 1fr;
+        grid-template: 1fr 1fr 1fr;
+    }
+
+    .usuario {
+        grid-column: 1 / 2;
+        grid-row: 1/ 2;
+    }
+
+    .cerrar-sesion {
+        grid-column: 1 / 2;
+        grid-row: 2/ 3;
+    }
+    .stock-usuario {
+        grid-column: 1 / 2;
+        grid-row: 3/ 4;
+    }
+
+    /* No mostrar ninguna imagen tanto del menú izquierdo como del derecho
+    este o no conectado el usuario.*/
+    .link-inicio img,
+    .link-links img,
+    .link-MostrarStock img,
+    .iniciar-sesion img,
+    .registrarse img,
+    .stock-usuario img,
+    .cerrar-sesion img,
+    .usuario img {
+       width: 50%;
+       height: auto;
+    }
+
+    /*Al ser la pantalla más chica la letra de los link se hace más grande
+    del menú izquierdo y derecho este o no el usuario conectado.*/
+    .link-inicio a,
+    .link-links a,
+    .link-MostrarStock a,
+    .iniciar-sesion a,
+    .registrarse a,
+    .stock-usuario a,
+    .cerrar-sesion a {
+        font-size: xx-large;
+    }
+
+    .usuario p {
+        font-size: xx-large;
+    }
+    /* La unica imagen del menú visible es el logo.*/
+    .logo_header img {
+        width: 80%;
+        height: auto;
+    }
+}
+
+/*
+  **************************************************************************
+  **************************************************************************
+  ********* ESTILOS DEL FOOTER *********************************************
+  **************************************************************************
+  **************************************************************************
+  
+  
+  */
+
+/* Estilo para el footer 
+dos columnas la de la izquierda mas chica que la de la derecha*/
+footer {
+    display: grid;
+    grid-template-columns: 35% 60%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    width: 80%;
+}
+
+/*Estilo de la columna de la izquierda, solo tiene una columna 
+  y una fila, texto centrado en el centro*/
+.izquierda-F {
+    background-color: #3c3c40;
+    border-radius: 2em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    justify-content: center;
+    text-align: center;
+    padding: 1em;
+    color: #d9d9d9;
+}
+
+/*Estilo de la columna de la derecha
+  donde hay 2 filas con 6 columnas cada una*/
+.derecha-F {
+    background-color: #3c3c40;
+    border-radius: 2em;
+    display: grid;
+    grid-template-columns: repeat(6, 15%);
+    grid-template-rows: 2;
+    justify-content: space-around;
+    padding: 1em;
+    color: #d9d9d9;
+}
+
+/*Estilo de los link de la derecha e email de la izquierda*/
+.izquierda-F a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: large;
+}
+
+.izquierda-F p {
+    font-size: large;
+}
+
+.izquierda-F a:hover {
+    font-weight: bolder;
+}
+
+/*Estilo de las imágienes*/
+.derecha-F img {
+    margin: 0 auto;
+    max-width: 40%;
+    height: auto;
+}
+
+.derecha-F a {
+    text-decoration: none;
+    color: #d9d9d9;
+    font-size: small;
+}
+
+.derecha-F a:hover {
+    font-weight: bolder;
+}
+
+/*
+    *********************************
+    ********* RESPONSIVE ************
+    ********* EL FOOTER *************
+    *********************************
+    */
+
+@media (max-width: 576px) {
+    footer {
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.3fr 1fr;
+    }
+
+    /*Ubicacación de las cajas*/
+    .izquierda-F {
+        grid-column: 1 / 2;
+        grid-row: 1/ 2;
+        margin-bottom: 1em;
+    }
+
+    .derecha-F {
+        grid-column: 1 / 2;
+        grid-row: 2/ 3;
+        height: auto;
+    }
+
+    .derecha-F {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 6;
+    }
+
+    /* Ubicación*/
+
+    .faceImg {
+        grid-column: 1 / 2;
+        grid-row: 1/ 2;
+    }
+
+    .faceA {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        align-self: center;
+    }
+
+    .twitchImg {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+    }
+
+    .twitchA {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+        align-self: center;
+    }
+
+    .instaImg {
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+    }
+
+    .instaA {
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+        align-self: center;
+    }
+
+    .twitterImg {
+        grid-column: 1 / 2;
+        grid-row: 4 / 5;
+    }
+
+    .twitterA {
+        grid-column: 2 / 3;
+        grid-row: 4 / 5;
+        align-self: center;
+    }
+
+    .youtuveImg {
+        grid-column: 1 / 2;
+        grid-row: 5 / 6;
+    }
+
+    .youtuveA {
+        grid-column: 2 / 3;
+        grid-row: 5 / 6;
+        align-self: center;
+    }
+
+    .pinterestImg {
+        grid-column: 1 / 2;
+        grid-row: 6 / 7;
+    }
+
+    .pinterestA {
+        grid-column: 2 / 3;
+        grid-row: 6 / 7;
+        align-self: center;
+    }
+
+    /*Tamaño texto de los link (a) y de las imágenes*/
+
+    .derecha-F div a {
+        font-size: medium;
+    }
+
+    .derecha-F div a img {
+        width: 50%;
+        height: auto;
+    }
+}

@@ -1,0 +1,180 @@
+.pagStockG {
+    display: grid;
+    grid-template-columns: 70% 25%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    max-width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  /*  Estilos para la caja izquierda .*/
+  .pagStockG-iz {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+  
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+  /* para poner estilo a la caja donde esta la tabla color y letras*/
+  
+  .cajaTabla {
+    max-width: 90%;
+    margin: 0 auto;
+    background-color: #732929;
+    color: #f2dcc9;
+    border-radius: 2em;
+    overflow: hidden;
+  }
+  
+  /* estilo para la caja donde se aloja la tabla*/
+  .tablaStockG {
+    max-width: 95%;
+    margin: 0 auto;
+    overflow: hidden; 
+  }
+  
+  /*tabla*/
+  
+  .tablaStockG table {
+    margin: 10px auto;
+    max-width: 100%;
+    table-layout: fixed;
+
+  }
+  
+  /*Color de los th y td*/
+  
+  .thColor {
+    background-color: #d9d9d9;
+    color: #732929;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+    white-space: normal; /*Cuando el texto esta al borde de la celda, hace un salto de línea.*/
+    word-break: break-all;/*Cuando una palabra llega al borde de la celda, se rompe y hace un salto de línea.*/
+
+  }
+  
+  .tdColor {
+    background-color: #f2dcc9;
+    color: #732929;
+    margin: 1em 1em;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    border-collapse: collapse;
+    text-align: center;
+    white-space: nowrap
+  }
+
+  /* Estilo para los "botones link" de la paginación.*/
+
+.paginacion a {
+  color: #732929;
+ 
+}
+
+.paginacion .active a {
+  background-color: #f2dcc9;
+  color: white; 
+}
+
+.paginacion a {
+  border: 1px solid #732929; 
+}
+
+  
+  /* Estilo para el tamaño para las imagenes de la BBDD*/
+
+  .imgBBDD{
+    height: 30%;
+    height: auto;
+  }
+  /* Estilos para la caja de la derecha.*/
+  .pagStockG-dch {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.5 1fr;
+  }
+  
+  /* Texto */
+  
+  .texto-pagStockG {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 10px;
+  }
+  
+  /* imagen*/
+  
+  .imagen-pagStockG img {
+    max-width: 100%;
+    height: auto;
+    align-self: center;
+  }
+  
+  /*
+  
+  ******************************************************************
+  ******************************************************************
+  ***************** responsive *************************************
+  ******************************************************************
+  ******************************************************************
+  */
+  
+  @media (max-width: 992px) {
+    .pagStockG {
+      display: grid;
+      grid-template-columns: 100%;
+      grid-template-rows: 80% 20%;
+      grid-row-gap: 5%;
+      font-size: smaller;
+    }
+  
+    .pagStockG-iz {
+      grid-column: 1 / 2;
+      grid-row: 1 / 2;
+    }
+  
+    .pagStockG-dch {
+      grid-column: 1 / 2;
+      grid-row: 2 / 3;
+      text-align: center;
+    }
+  
+    .imagen-pagStockG {
+      max-width: 60%;
+      height: auto;
+      align-self: center;
+      justify-self: center;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .pagStockG {
+      display: grid;
+      grid-template-columns: 100%;
+      grid-template-rows: 100%;
+      justify-self: center;
+    }
+  
+    .tablaStockG {
+      max-width: 95% !important;
+      font-size: x-small;
+    }
+  
+    /* no hay información para mostrar*/
+    .pagStockG-dch {
+      display: none;
+    }
+  }
+  

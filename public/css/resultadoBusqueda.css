@@ -1,0 +1,204 @@
+.pagresultadoB {
+    display: grid;
+    grid-template-columns: 70% 25%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    max-width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*  Estilos para la caja izquierda .*/
+.pagresultadoB-iz {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 80% 20%;
+}
+
+/* ubicación de los principales div.*/
+
+.pagresultadoB-iz {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+
+.pagresultadoB-dch {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+}
+
+/* ubicacion de la tabla y del link que lleva a la página de stock de usuario*/
+
+.pagresultadoB-iz .cajaTabla {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    justify-self: center;
+    margin: 1em;
+}
+
+.pagresultadoB-iz .linkAtras {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+    background-color: #f2c48d;
+    margin: 1em;
+}
+
+.pagresultadoB-iz .linkAtras a img {
+    width: 20%;
+    height: auto;
+    margin: 0 auto;
+}
+/* para poner estilo a la caja donde esta la tabla color y letras*/
+
+.cajaTabla {
+    width: 80%;
+    margin: 0 auto;
+    background-color: #732929;
+    color: #f2dcc9;
+    border-radius: 2em;
+    overflow: hidden;
+}
+
+/* estilo para la caja donde se aloja la tabla*/
+.tablaresultadoB {
+    width: 70%;
+    margin: 0 auto;
+    overflow: hidden;
+    text-align: center; /* Centrar el contenido dentro del div */
+    font-size: 4vw; /* 4% del ancho de la pantalla.*/
+
+}
+
+/* estilo para el link, en el caso de que no haya resultado de búsqueda.*/
+.tablaresultadoB a {
+    font-size: 2vw; /* 4% del ancho de la pantalla.*/
+    font-weight: 500;   /* Peso de fuente similar a h5 */
+    text-decoration: none; /* Quitar el subrayado */
+    color: inherit; /* Mantener el color del texto inicial */
+    transition: color 0.3s; /* Transición suave para el cambio de color */
+}
+
+.tablaresultadoB a:hover{
+    font-weight: bolder;
+}
+
+/*tabla*/
+
+.tablaresultadoB table {
+    width: 70%;
+    margin: 10px auto;
+    table-layout: fixed;
+}
+
+/*Color de los th y td*/
+
+.thColor {
+    background-color: #d9d9d9;
+    color: #732929;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+    white-space: normal; /*Cuando el texto esta al borde de la celda, hace un salto de línea.*/
+    word-break: break-all; /*Cuando una palabra llega al borde de la celda, se rompe y hace un salto de línea.*/
+}
+
+.tdColor {
+    background-color: #f2dcc9;
+    color: #732929;
+    margin: 1% 1%;
+    border-collapse: collapse;
+    white-space: normal; /*Cuando el texto esta al borde de la celda, hace un salto de línea.*/
+    word-break: break-all; /*Cuando una palabra llega al borde de la celda, se rompe y hace un salto de línea.*/
+}
+
+/* Estilos para la caja de la derecha.*/
+.pagresultadoB-dch {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.5 1fr;
+}
+
+/* Texto */
+
+.texto-pagresultadoB {
+   /* font-size: 16px; */
+   font-size: 2vw; /* 2% del ancho de la pantalla.*/
+
+    line-height: 1.5;
+    margin: 10px 10px;
+}
+
+/* imagen*/
+
+.imagen-pagresultadoB img {
+    max-width: 100%;
+    height: auto;
+    align-self: center;
+}
+
+/*
+  
+  ******************************************************************
+  ******************************************************************
+  ***************** responsive *************************************
+  ******************************************************************
+  ******************************************************************
+  */
+
+@media (max-width: 992px) {
+    .pagresultadoB {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: 80% 20%;
+        grid-row-gap: 5%;
+        font-size: smaller;
+    }
+
+    .pagresultadoB-iz {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+    }
+
+    .pagresultadoB-dch {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+        text-align: center;
+    }
+
+    .imagen-pagresultadoB {
+        max-width: 60%;
+        height: auto;
+        align-self: center;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .pagresultadoB {
+        display: grid;
+        grid-template-columns: 100%;
+        grid-template-rows: 100%;
+        justify-self: center;
+    }
+
+    .tablaresultadoB {
+        max-width: 95% !important;
+        font-size: x-small;
+    }
+
+    /* no hay información para mostrar*/
+    .pagresultadoB-dch {
+        display: none;
+    }
+}

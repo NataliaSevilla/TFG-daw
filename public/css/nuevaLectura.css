@@ -1,0 +1,106 @@
+
+
+.nuevaLectura {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 70% 25%;
+    grid-column-gap: 5%;
+    margin: 20px auto;
+    max-width: 80%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*----------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+ ------------------------------------------Estilo de la izquierda---------------------------------
+ -----------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------*/
+.nuevaLecturaIzquierda {
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2);
+    
+    
+}
+
+/* ubicacion de las 3 cajas (texto, formulario y link para ir al stock*/
+
+.nuevaLecturaIzquierda .nuevaLectura_Resultado {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    text-align: center;
+      
+}
+
+.nuevaLecturaIzquierda .flinkAtras-nuevaLectura {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;   
+    text-align: center;
+}
+
+/* Espacio entre párrafos*/
+
+.nuevaLecturaIzquierda .nuevaLectura_Resultado p {
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+/* estilo del link de la imagen del libro*/
+
+.nuevaLecturaIzquierda .linkAtras-nuevaLectura a {
+    
+}
+
+
+/* Estilo del link del boton para ir al stock de libros*/
+
+.nuevaLecturaIzquierda .linkAtras-nuevaLectura a img {
+    width: 20%;
+}
+.nuevaLecturaIzquierda .linkAtras-nuevaLectura a:hover {
+    transform: scale(1.05);
+}
+
+/*----------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+ ------------------------------------------Estilo de la derecha---------------------------------
+ -----------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------*/
+
+.nuevaLecturaDerecha {
+    background-color: #f2c48d;
+    color: #732929;
+    border-radius: 2em;
+    padding: 1em;
+}
+
+.nuevaLecturaDerecha p, h2 {
+    margin-top: 2em;
+    margin-bottom: 2em;
+    text-align: center;
+}
+
+.nuevaLecturaDerecha h2{
+    font-weight: bolder;
+}
+
+.nuevaLecturaDerecha p span{
+font-weight: bold;
+
+}
+
+
+
+/*----------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+ ------------------------------------------Responsive---------------------------------
+ -----------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------*/
+
+
+ @media (max-width: 576px) {
+  
+  }
